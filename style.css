@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* GENEL AYARLAR */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f1e9;
+    color: #29221d;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ÜST MENÜ */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 27px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    background: rgba(20, 15, 12, 0.25);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.logo span {
+    color: #d5b477;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #d5b477;
+}
+
+/* ANA GİRİŞ EKRANI */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(20, 14, 11, 0.48),
+            rgba(20, 14, 11, 0.60)
+        ),
+        url("images/topkapi.jpg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    padding: 120px 20px 80px;
+    animation: appear 1.2s ease;
+}
+
+.eyebrow {
+    color: #c9aa72;
+    letter-spacing: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 10vw, 125px);
+    line-height: 0.88;
+    font-weight: 500;
+    letter-spacing: 7px;
+}
+
+.gold-line {
+    width: 75px;
+    height: 2px;
+    background: #c9aa72;
+    margin: 32px auto;
+}
+
+.hero-description {
+    font-size: 15px;
+    letter-spacing: 1px;
+    line-height: 2;
+    color: #eee4d7;
+}
+
+.discover-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 28px;
+    border: 1px solid #c9aa72;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.discover-btn:hover {
+    background: #c9aa72;
+    color: #211914;
+    transform: translateY(-4px);
+}
+
+.discover-btn span {
+    margin-left: 12px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 7%;
+    right: 7%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #e8dfd2;
+}
+
+/* İÇERİK BÖLÜMLERİ */
+
+.content-section {
+    min-height: 430px;
+    padding: 110px 12%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    scroll-margin-top: 30px;
+}
+
+.content-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.content-section > p:last-of-type {
+    max-width: 650px;
+    line-height: 2;
+    color: #71685e;
+}
+
+/* KOYU BÖLÜM */
+
+.dark-section {
+    background: #30221d;
+    color: white;
+}
+
+.dark-section > p:last-of-type {
+    color: #d3c5b4;
+}
+
+/* TÜBİTAK BÖLÜMÜ */
+
+.project-section {
+    background: #e9dfcf;
+}
+
+/* ALT BİLGİ */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #211914;
+    color: #d5b477;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* GİRİŞ ANİMASYONU */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TELEFON VE TABLET UYUMLULUĞU */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 4%;
+    }
+
+    .navbar nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+
+    .hero-bottom {
+        font-size: 7px;
+    }
+
+    .content-section {
+        padding: 90px 7%;
+    }
+
+    .content-section h2 {
+        font-size: 38px;
+    }
+}
+
+/* KÜÇÜK EKRANLAR */
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 60px;
+    }
+
+    .hero-bottom {
+        left: 4%;
+        right: 4%;
+        font-size: 6px;
+    }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topkapı Sarayı</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 500;
+      color: #1a1411;
+    }
+
+    h1, h2, h3, .logo {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .content-section:not(.dark-section) {
+      color: #1a1411;
+    }
+
+    .content-section:not(.dark-section) p,
+    .content-section:not(.dark-section) h2,
+    .content-section:not(.dark-section) h3 {
+      color: #1a1411;
+      font-weight: 500;
+    }
+
+    .content-section:not(.dark-section) h2 {
+      font-weight: 600;
+    }
+
+    .content-section p {
+      font-size: 16px;
+      line-height: 2;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header class="navbar">
+    <a href="#hero" class="logo">TOPKAPI <span>SARAYI</span></a>
+    <nav>
+      <a href="#tarihce">Tarihçe</a>
+      <a href="#mimari">Mimari ve Önemli Yerler</a>
+      <a href="#eserler">Eserler</a>
+      <a href="#tubitak">TÜBİTAK Projemiz</a>
+    </nav>
+  </header>
+
+  <!-- ANA GİRİŞ EKRANI -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">OSMANLI İMPARATORLUĞU'NUN KALBİ</p>
+      <h1>TOPKAPI<br>SARAYI</h1>
+      <div class="gold-line"></div>
+      <p class="hero-description">
+        Yüzyıllar boyunca imparatorluğun yönetim merkezi, padişahların ikametgahı<br>
+        ve eşsiz hazinelerin koruyucusu olan tarihi miras.
+      </p>
+      <a href="#tarihce" class="discover-btn">KEŞFETMEYE BAŞLA <span>&#8595;</span></a>
+    </div>
+
+    <div class="hero-bottom">
+      <span>İSTANBUL, TÜRKİYE</span>
+      <span>1460 — 1856</span>
+    </div>
+  </section>
+
+  <!-- TARİHÇE BÖLÜMÜ (AÇIK ZEMİN) -->
+  <section id="tarihce" class="content-section">
+    <p class="eyebrow">KURULUŞ VE YÜKSELİŞ</p>
+    <h2>Sarayın Tarihçesi</h2>
+    <div class="gold-line"></div>
+    <p>
+      Fatih Sultan Mehmed tarafından 1460 yılında yapımına başlanan Topkapı Sarayı,
+      yaklaşık dört yüz yıl boyunca Osmanlı İmparatorluğu'nun idare, eğitim ve sanat merkezi olmuştur.
+    </p>
+    <a href="tarihce.html" class="discover-btn" style="color: #1a1411;">TARİHÇEYİ İNCELE <span>&#8594;</span></a>
+  </section>
+
+  <!-- MİMARİ VE ÖNEMLİ YERLER BÖLÜMÜ (KOYU KAHVERENGİ ZEMİN) -->
+  <section id="mimari" class="content-section dark-section">
+    <p class="eyebrow">AVLULAR VE YAPILAR</p>
+    <h2>Mimari ve Önemli Yerler</h2>
+    <div class="gold-line"></div>
+    <p>
+      Dört ana avlu etrafında şekillenen saray; Bab-ı Hümayun, Divan-ı Hümayun,
+      Enderun Avlusu, Harem Dairesi ve Bağdat Köşkü gibi özgün Osmanlı mimarisi örneklerini barındırır.
+    </p>
+    <a href="mimari.html" class="discover-btn">MİMARİYİ KEŞFET <span>&#8594;</span></a>
+  </section>
+
+  <!-- ESERLER BÖLÜMÜ (KREM / BEJ ZEMİN) -->
+  <section id="eserler" class="content-section">
+    <p class="eyebrow">KOLEKSİYONLAR VE HAZİNE</p>
+    <h2>Eserler</h2>
+    <div class="gold-line"></div>
+    <p>
+      Kutsal Emanetler, Kaşıkçı Elması, Topkapı Hançeri, padişah kaftanları ve dünyaca ünlü
+      Çin porselenleri sarayın zengin koleksiyonları arasında yer alır.
+    </p>
+    <a href="eserler.html" class="discover-btn" style="color: #1a1411;">ESERLERİ GÖR <span>&#8594;</span></a>
+  </section>
+
+  <!-- TÜBİTAK PROJEMİZ BÖLÜMÜ -->
+  <section id="tubitak" class="content-section project-section">
+    <p class="eyebrow">ARAŞTIRMA VE İNOVASYON</p>
+    <h2>TÜBİTAK Projemiz</h2>
+    <div class="gold-line"></div>
+    <p>
+      Topkapı Sarayı'nın tarihi, mimari dokusu ve kültürel mirasını dijital ortamda
+      daha erişilebilir ve etkileşimli kılmak için hazırladığımız TÜBİTAK projemizin detayları buradadır.
+    </p>
+    <a href="tubitak.html" class="discover-btn" style="color: #1a1411;">PROJEYİ İNCELE <span>&#8594;</span></a>
+  </section>
+
+  <!-- ALT BİLGİ -->
+  <footer>
+    <p>TOPKAPI SARAYI REHBERİ &copy; 2026</p>
+  </footer>
+
+  <!-- YUMUŞAK KAYDIRMA JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const links = document.querySelectorAll('a[href^="#"]');
+
+      links.forEach(link => {
+        link.addEventListener("click", function (event) {
+          const targetId = this.getAttribute("href");
+          if (!targetId || targetId === "#") return;
+
+          const target = document.querySelector(targetId);
+          if (!target) return;
+
+          event.preventDefault();
+
+          const targetPosition =
+            target.getBoundingClientRect().top + window.scrollY - 20;
+
+          const startPosition = window.scrollY;
+          const distance = targetPosition - startPosition;
+          const duration = 1200;
+
+          let startTime = null;
+
+          function animateScroll(currentTime) {
+            if (startTime === null) {
+              startTime = currentTime;
+            }
+
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+
+            const ease = progress < 0.5
+              ? 4 * progress * progress * progress
+              : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+            window.scrollTo({
+              top: startPosition + distance * ease,
+              behavior: "instant"
+            });
+
+            if (progress < 1) {
+              requestAnimationFrame(animateScroll);
+            } else {
+              history.replaceState(null, "", targetId);
+            }
+          }
+
+          requestAnimationFrame(animateScroll);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
